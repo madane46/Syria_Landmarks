@@ -55,6 +55,11 @@ nav a:hover {
     color: rgb(255, 233, 233);
     position: relative;
     overflow: hidden;
+    height: 62vh;        /* يأخذ 62% من ارتفاع الشاشة بدل كامل الشاشة */
+  min-height: 380px;   /* يضمن ألا يصغر كثيراً على الشاشات الصغيرة */
+  max-height: 520px;   /* يمنع تمدده المبالغ فيه على الشاشات الكبيرة */
+  background-size: cover;
+  background-position: center 40%; /* يركّز على القلعة في المنتصف عند القص */
 }
 
 
@@ -143,7 +148,7 @@ nav a:hover {
 .landmarks {
     padding: 30px 20px;
     text-align: center;
-    background-color: white;
+    background-color: #f7f4ed
 }
 
 /* عنوان القسم */
@@ -217,15 +222,19 @@ nav a:hover {
 }
 
 /* زر اكتشف المزيد */
-.landmark-info a {
-    display: inline-block;
-    background-color: #d6b66e;
+/* زر اكتشف المزيد */
+.more-btn {
+    flex: 1;
+    background-color: #d6ad4e;
     color: #18392b;
+    padding: 11px 10px;
+    border-radius: 10px;
     text-decoration: none;
-    padding: 10px 20px;
-    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
     transition: 0.3s;
 }
+
 
 /* تأثير المرور على البطاقة */
 .landmark-card:hover {
@@ -238,6 +247,21 @@ nav a:hover {
     background-color: #18392b;
     color: white;
 }
+
+.map-btn {
+    background-color: #f5f3eb;
+    color: #18392b;
+    border: 1px solid #e5dfce;
+    padding: 11px 13px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+
 /* قسم من نحن */
 .about {
     padding: 60px 50px;
