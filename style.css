@@ -11,16 +11,17 @@ body {
 
 header {
     display: flex;
-    justify-content: space-between;
+    justify-content:space-around;
     align-items: center;
     padding: 20px 50px;
-    background-color: #18392b;
+    background-color: #1c3c26;
     color: white;
 }
 
 .logo {
-    font-size: 25px;
+    font-size: 35px;
     font-weight: bold;
+    color: #009400;
 }
 
 nav ul {
@@ -31,8 +32,9 @@ nav ul {
 
 nav a {
     text-decoration: none;
-    color: white;
-    font-size: 17px;
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+    
 }
 
 nav a {
@@ -54,12 +56,7 @@ nav a:hover {
     text-align: center;
     color: rgb(255, 233, 233);
     position: relative;
-    overflow: hidden;
-    height: 62vh;        /* يأخذ 62% من ارتفاع الشاشة بدل كامل الشاشة */
-  min-height: 380px;   /* يضمن ألا يصغر كثيراً على الشاشات الصغيرة */
-  max-height: 520px;   /* يمنع تمدده المبالغ فيه على الشاشات الكبيرة */
-  background-size: cover;
-  background-position: center 40%; /* يركّز على القلعة في المنتصف عند القص */
+    height: 350px;
 }
 
 
@@ -97,73 +94,26 @@ nav a:hover {
   font-weight: 700;
 }
 
-/* قسم التعريف بالحضارة السورية */
-.intro {
-    padding: 30px 20px;
-    text-align: center;
-    background-color: #194a00;
-}
-
-/* حاوية البطاقات */
-.features {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    align-items: stretch;
-    padding: 20px 0;
-    gap: 25px;
-}
-
-/* البطاقات */
-.features div {
-    width: 300px;
-    padding: 25px 20px;
-    background-color: white;
-    border-radius: 10px;
-    border: 1px solid #e5e5e5;
-    transition: 0.3s;
-}
-
-/* عناوين البطاقات */
-.features h3 {
-    color: #18392b;
-    font-size: 21px;
-    margin-bottom: 15px;
-}
-
-/* نصوص البطاقات */
-.features p {
-    color: #666;
-    font-size: 16px;
-    line-height: 1.8;
-}
-
-/* تأثير عند تمرير الماوس */
-.features div:hover {
-    transform: translateY(-8px);
-    background-color: #f0f7f2;
-    border-color: #d6b66e;
-}
 /* قسم المعالم السياحية */
 .landmarks {
     padding: 30px 20px;
     text-align: center;
-    background-color: #f7f4ed
+    background-color: #d7d7d7
 }
 
 /* عنوان القسم */
 .landmarks h2 {
     font-size: 30px;
-    color: #18392b;
+    color: #00512f;
     margin-bottom: 15px;
 }
 
 /* وصف القسم */
 .landmarks-intro {
     font-size: 17px;
-    color: #666;
+    color: #4d2f2f;
     margin-bottom: 40px;
-    line-height: 1.8;
+
 }
 
 /* الحاوية التي تضم البطاقات */
@@ -266,19 +216,19 @@ nav a:hover {
 .about {
     padding: 60px 50px;
     text-align: center;
-    background-color: #ffffff;
+    background-color: #1b3420;
 }
 
 .about h2 {
     font-size: 30px;
-    color: #18392b;
+    color: #ffffff;
     margin-bottom: 25px;
 }
 
 .about p {
     max-width: 800px;
     margin: auto;
-    color: #555;
+    color: #ffffff;
     font-size: 18px;
     line-height: 2;
 }
